@@ -12,7 +12,7 @@ export default function Layout({ children }: LayoutProps) {
               Home
             </a>&nbsp; &nbsp;
             <a href="https://theagenticai.io" className="hover:text-slate-600 cursor-pointer">
-              The Agentic AI
+              The Oracle AI
             </a>
           </nav>
         </div>
