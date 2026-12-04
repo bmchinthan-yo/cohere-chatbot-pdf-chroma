@@ -28,7 +28,7 @@ export default async function handler(
     /* create vectorstore*/
     const vectorStore = await Chroma.fromExistingCollection(
       new CohereEmbeddings({
-        model: "embed-english-v3.0",
+        model: "cohere.embed-v4.0",
       }),
       {
         collectionName: COLLECTION_NAME,
